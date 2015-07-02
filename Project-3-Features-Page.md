@@ -47,7 +47,7 @@ Multiple Devs can work on the same feature
 | 1             |               |      |
 | 2             |Peter          |      |
 | 3             |               |      |
-| 4             |               |      |
+| 4             |Mario          |      |
 | 5             |               |      |
 | 6             |               |      |
 | 7             |               |      |
