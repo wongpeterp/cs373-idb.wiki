@@ -1,0 +1,1 @@
+This Folder contains notes from group meetings
