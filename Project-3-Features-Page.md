@@ -42,10 +42,12 @@ Format the report clearly, attractively, and consistently, using good headers, f
 
 Multiple Devs can work on the same feature
 
+Time is in hours
+
 | Feature       | Developer     | Time |
 | ------------- |:-------------:|-----:|
 | 1             |               |      |
-| 2             |Peter          |      |
+| 2             |Peter          |  .5  |
 | 3             |               |      |
 | 4             |Mario          |      |
 | 5             |               |      |
@@ -54,6 +56,13 @@ Multiple Devs can work on the same feature
 | 8             |               |      |
 | 9             |               |      |
 | 10            |   ALL         |      |
+
+**Notes**
+
+**Feature 2**: (7/2/15) API is set up and connected to github repo. More modification must be made.
+
+
+
 
 
 
