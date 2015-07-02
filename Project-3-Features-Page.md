@@ -49,12 +49,12 @@ Time is in hours
 | 1             |               |      |
 | 2             |Peter          |  .5  |
 | 3             |Peter          |      |
-| 4             |Mario          |      |
+| 4             |Mario , Marg.  |      |
 | 5             |               |      |
 | 6             |               |      |
 | 7             |               |      |
 | 8             |               |      |
-| 9             |               |      |
+| 9             |Marg.          |      |
 | 10            |   ALL         |      |
 
 **Notes**
