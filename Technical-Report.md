@@ -30,9 +30,12 @@ The intention of [8bytedining](8bytedining.me) is to provide a convenient interf
   Within the database, we will have three models:
 * Recipes
    * Attributes
-    > A **recipe** will be identified by its recipe_id, which serves as the primary key.  Other attributes of the recipe include its name, url, cooking method, image, and a thumbnail of that image.  These attributes are not directly related to the other models, and will be extended to include fields such as nutrition information and price per given quantity.
+> A **recipe** will be identified by its recipe_id, which serves as the primary key.  
+> Other attributes of the recipe include its name, url, cooking method, image, and a thumbnail of that image.  
+> These attributes are not directly related to the other models, and will be extended to include fields 
+> such as nutrition information and price per given quantity.
    * DB relations:
-    > Each recipe belongs to a particular cuisine, identified by the ForeignKey(Cuisine), and while there exist multiple recipes for any given cuisine, no two cuisines apply to the same recipe.
+> Each recipe belongs to a particular cuisine, identified by the ForeignKey(Cuisine), and while there exist multiple > recipes for any given cuisine, no two cuisines apply to the same recipe.
   
 * Ingredients
    * Attributes
