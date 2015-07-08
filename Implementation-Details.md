@@ -5,8 +5,8 @@
 * Rackspace Server
 * Database Management
 
-[Front-end Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Front-end:-Technical-Implementation-Details)
-###AngularJS
+####[Front-end Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Front-end:-Technical-Implementation-Details)
+* AngularJS
 * Pages
 * Controllers
 * Django/AngularJS Conflicts and Workaround
