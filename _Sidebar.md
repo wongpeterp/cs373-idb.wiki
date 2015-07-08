@@ -1,4 +1,12 @@
 ##[Technical Report](https://github.com/wongpeterp/cs373-idb/wiki/Technical-Report)
+Title
+The group name. The group members.
+Introduction
+What is the problem? What are the use cases?
+Design
+RESTful API DB models
+Tests
+unit tests of the models
 
 ###Ops
 #####[Group Meeting Notes](https://github.com/wongpeterp/cs373-idb/wiki/Group-Meeting-Notes)
