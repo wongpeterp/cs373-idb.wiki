@@ -162,6 +162,5 @@ Additionally, we connected the IP address of our server to the domain name, whic
 
 ## Database
 ###
-
+   The database will be implemented using SQLAlchemy and MySQL. It will contain three main tables that include Recipes, Ingredients, and Cuisines. The Recipes table will contain the following attributes name, recipe_id, url, directions, nutritionalInfo, Cuisine, Ingredients and image. The ingredients table will contain the following attributes name, recipe_count, ingredients_id, cuisines, and recipes. The Cuisine table will contain the following attributes name, cusine_id, url, recipe_count, ingredients, and recipes. The following relationships will exist within the tables recipes have a one to many relationship with ingredients, ingredients have a many to many relationship to cuisine, and Cuisine have a one to many relationship with recipes. For the scope of project 3 the SQL database has not been implemented yet but the basic framework will look in a similar manner to the specified here. The data for the database will be obtained by parsing a json file obtained from the Pearson Kitchen Manager API.
 ***
-
