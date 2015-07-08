@@ -132,9 +132,11 @@ Implementation Details – AngularJS/HTML
 #### Controllers
    In this instance, there exists a controller for each model – recipes, cuisines, and ingredients. Each controller pulls the relevant .json file from the data directory and stores all of its data in a variable in scope. For dynamic implementation, there will be three page files – RecipeIndex.html, CuisineIndex.html, and IngredientIndex.html. However, for phase 1 of the project, dynamic implementation was not feasible, and instead a static implementation was used. For this there are 9 html files, 3 for each model, which specifically reference not only the relevant controller, but the relevant index within that controller.
 
+#### Django/AngularJS Conflicts and Workaround
    Once inside a `<div>` that references a controller, elements in scope of that controller can be referenced within the format `{{ }}`. However, this format was incompatible with Django, which already uses that format. Therefore, all instances of `{{ }}` were replaced with `{[{ }]}`, and this configuration was set up in the main javascript file.
 
-   For the purposes of static page generation, the json for (for example) all recipies, was specifcially indexed by one recipe – the recipe that static page represented, such as “Aunt Ruthie's Pot Roast”. From here, relevant information is encoded in html in order to look nice. The only code that is not normal for html is the ng-repeat code, which allows the webpage to iterate over elements in a controller's scope. This makes iterating over other relevant models trivial.
+#### Static page generation
+   For the purposes of static page generation, the json for (for example) all recipes, was specifically indexed by one recipe – the recipe that static page represented, such as “Aunt Ruthie's Pot Roast”. From here, relevant information is encoded in html in order to look nice. The only code that is not normal for html is the ng-repeat code, which allows the webpage to iterate over elements in a controller's scope. This makes iterating over other relevant models trivial.
 
    Finally, temporary static links were included. Eventually, every model will link to a dynamic page, however in the meantime the links seek out .html files with the same name (since no names are repeated). This leads to a lot of links, only a few of which work. It simulates end-of-project visual appearance while only supporting phase 1 functionality. These links will have to be significantly rewritten in order to support dynamic page generation.
 
