@@ -85,6 +85,7 @@ unit tests of the models
 
 ### Rackspace
    In order to connect the domain name 8bytedining.me to the Rackspace server, the Networking -> Cloud DNS settings were changed: the nameserver aliases were:
+
     dns1.stabletransit.com
     dns2.stabletransit.com
 ## Database
