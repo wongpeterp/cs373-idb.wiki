@@ -21,7 +21,12 @@ This technical report discusses the various technologies and architectures used 
 
 ### The Problem
 
-With 
+   We want a convenient, portable, intuitive recipe and pantry manager.  It should enable a user to search for and sort recipes based on 
+   which ingredients they do and do not contain, the nutrition content of the recipes, and the cuisines to which those recipes correspond.
+
+   This app should be a useful tool for users wishing to find recipes that fit within a variety of contraints, such as recipes that
+   include what a user already has in his or her pantry or refrigerator, low-budget recipes, and recipes that fit a particular 
+   type of cuisine.
 
 ### Use Cases
 
