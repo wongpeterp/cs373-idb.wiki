@@ -1,29 +1,13 @@
 ##[Technical Report](https://github.com/wongpeterp/cs373-idb/wiki/Technical-Report)
 ##[Home](https://github.com/wongpeterp/cs373-idb/wiki/Technical-Report)
-##[Title and Group]
-##[Introduction]
-##[Design]
-####[Use Cases]
-##[Tests]
-##[Implementation Details]
-
-    [Back-end Technical Implementation Details]
-    [Front-end: Technical Implementation Details]
-    Technical Reports Requirement
-    Test Cases
-    
-    
-
-
-
-Title
-The group name. The group members.
-Introduction
-What is the problem? What are the use cases?
-Design
-RESTful API DB models
-Tests
-unit tests of the models
+##[Title and Group](https://github.com/wongpeterp/cs373-idb/wiki/Title,-Group,-and-Introduction)
+##[Introduction](https://github.com/wongpeterp/cs373-idb/wiki/Introduction)
+##[Design](https://github.com/wongpeterp/cs373-idb/wiki/Design)
+####[Use Cases](https://github.com/wongpeterp/cs373-idb/wiki/Use-Cases)
+##[Tests](https://github.com/wongpeterp/cs373-idb/wiki/Test-Cases)
+##[Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Implementation-Details)
+####[Front-end: Technical Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Front-end:-Technical-Implementation-Details)
+####[Back-end Technical Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Back-end-Technical-Implementation-Details)
 
 ###Ops
 #####[Group Meeting Notes](https://github.com/wongpeterp/cs373-idb/wiki/Group-Meeting-Notes)
