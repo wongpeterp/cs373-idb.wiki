@@ -1,4 +1,21 @@
 ##[Technical Report](https://github.com/wongpeterp/cs373-idb/wiki/Technical-Report)
+##[Home](https://github.com/wongpeterp/cs373-idb/wiki/Technical-Report)
+##[Title and Group]
+##[Introduction]
+##[Design]
+####[Use Cases]
+##[Tests]
+##[Implementation Details]
+
+    [Back-end Technical Implementation Details]
+    [Front-end: Technical Implementation Details]
+    Technical Reports Requirement
+    Test Cases
+    
+    
+
+
+
 Title
 The group name. The group members.
 Introduction
