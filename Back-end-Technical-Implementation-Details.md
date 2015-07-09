@@ -1,5 +1,14 @@
 ## Back-end
 ### Django
+
+For the support of the backend we utilized Django, the open source application framework.  As Django’s foundations lay on the premise of creating a complex and supporting dynamic website, our team used the tool’s capabilities to support our site. As Django will be used in the coming weeks to facilitate the creation of relations in our database, the tool was used in this iteration to support the models, views, and URLs of the application. 
+
+In terms of facilitating our models (recipes, ingredients, and cuisines) Django provided a convenient way to set the models and their attributes in Models.py.  Although our team’s intention is to use the models with PostgreSQL to facilitate database management, the Django models provided a centralized location to plan and develop our design. 
+
+Furthermore, Django during this iteration was used to facilitate and support the individual webpages. As the framework supports centralized locations on how to handle individual pages, the application could be structured around a particular configuration. The design of the site and application focused on hosting the URLs with urls.py, the views in views.py, the static content (JavaScript, CSS, and images) in the static directory of the application, and the individual pages in the templates folder.  With providing such an easily generated and structured framework, running the application though the configuration of the settings.py file locally and on the virtual machine was simple and effective. 
+ 
+For future development on this web application, our focus on using Django will continue. As the addition of regular expressions can be implemented for serving URLs and views more effectively and the structure for our database will be facilitated off of our models; the continuing functionality of our site will be served by Django. 
+
 ### The webserver: Nginx
    Since our django application sends data to port 8000, and we could not send data to port 80 due to permissions configurations for low-numbered well-known ports. I set up an Nginx webserver as an intermediary between the GET requests on our webpage to our Rackspace server.
    In /etc/nginx/sites-enabled/default, I changed the configuration such that Nginx would listen on port 80 and reroute the GET requests and other data to port 8000, where our django app was running.  This way, we eliminated the need to append the port number 8000 to the url just too access our webpage.
