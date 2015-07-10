@@ -3,7 +3,7 @@
 
 ***
 
-# Members:
+# Members: 
 * Peter Wong
 * Marguerite West-Driga
 * Mario Solis
