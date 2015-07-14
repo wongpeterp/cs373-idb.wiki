@@ -265,7 +265,7 @@ The database now contains three main tables:
 *   Ingredients
 *   Cuisines
 
-The Recipes table will contain the following attributes:
+The **Recipes** table will contain the following attributes:
 *   name
 *   recipe_id
 *   url
@@ -273,16 +273,16 @@ The Recipes table will contain the following attributes:
 *   nutritionalInfo
 *   Cuisine
 *   Ingredients
-*   image. 
+*   image 
 
-The ingredients table will contain the following attributes:
+The **Ingredients** table will contain the following attributes:
 *   name
 *   recipe_count
 *   ingredients_id
 *   cuisines
 *   recipes
 
-The Cuisine table will contain the following attributes:
+The **Cuisines** table will contain the following attributes:
 *   name
 *   cusine_id
 *   url
