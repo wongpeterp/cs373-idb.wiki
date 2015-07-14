@@ -303,11 +303,11 @@ allows the user to enter the postgres console and input both SQL commands, which
 `\dt` shows the tables contained in the database to which the user is connected.
 
 #### Table Creation
-
+Tables (for Recipes, Ingredients, and Cuisines) are created using Django's manage.py script, rather than directly in the postgres console. (This is technically possible, but is streamlined using the Django framework).  In order to create tables, Django references the models.py script containing the schema, and creates the corresponding (empty) tables.  This is done with the `./manage.py makemigrations foodApp` and `./manage.py migrate` commands.  The ManyToManyField is an interesting field or data type that can be used within models.py.  With this field in particular, Django constructs a new table that shows the many-to-many relations between two tables.  For example, in our app, we have recipes and ingredients, with a recipe having many ingredients and an ingredient occurring in many recipes.  Django ./manage.py migrate uses this setup to create a table for each basic model (table foodApp_ingredients and foodApp_recipes), and an additional table foodApp_recipes_ingredients that maps recipes and ingredients.
 
 # 
 
 #### Providing initial data for the database
-  The first challenge with regards to pop
+
 
 ***
