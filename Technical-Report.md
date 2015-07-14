@@ -288,7 +288,8 @@ The **Cuisines** table will contain the following attributes:
 *   url
 *   ingredients
 *   recipes
-   
+
+
    The following relationships will exist within the tables recipes have a one to many relationship with ingredients, ingredients have a many to many relationship to cuisine, and Cuisine have a one to many relationship with recipes. For the scope of project 3 the SQL database has not been implemented yet but the basic framework will look in a similar manner to the specified here. The data for the database will be obtained by parsing a json file obtained from the Pearson Kitchen Manager API.
 
 #### Implementation:
