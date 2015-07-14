@@ -292,6 +292,22 @@ The **Cuisines** table will contain the following attributes:
 
    The following relationships will exist within the tables recipes have a one to many relationship with ingredients, ingredients have a many to many relationship to cuisine, and Cuisine have a one to many relationship with recipes. For the scope of project 3 the SQL database has not been implemented yet but the basic framework will look in a similar manner to the specified here. The data for the database will be obtained by parsing a json file obtained from the Pearson Kitchen Manager API.
 
-#### Implementation:
-   The database was implemented with PostgreSQL
+### Implementation:
+#### Setting up the database
+   The database was implemented with PostgreSQL.  This required the installation of postgresql and psycopg2.
+
+To create a table in PostgreSQL, the database must already be in place.  We created the database simply by entering "create database food_db" within postgres.
+$ `psql`
+allows the user to enter the postgres console and input both SQL commands, which interact with the database itself) and postgres commands, which interacts with postgres, and start with a '\'.
+`\c my_database` connects the user to a particular database, which is necessary for the user to view the tables within a given database.
+`\dt` shows the tables contained in the database to which the user is connected.
+
+#### Table Creation
+
+
+# 
+
+#### Providing initial data for the database
+  The first challenge with regards to pop
+
 ***
