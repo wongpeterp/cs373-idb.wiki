@@ -261,30 +261,30 @@ Additionally, we connected the IP address of our server to the domain name, whic
 ## Database
 ###
 The database now contains three main tables:
-   > Recipes
-   > Ingredients
-   > Cuisines
+   Recipes
+   Ingredients
+   Cuisines
 The Recipes table will contain the following attributes:
-   > name
-   > recipe_id
-   > url
-   > directions
-   > nutritionalInfo
-   > Cuisine
-   > Ingredients
-   > image. 
+   name
+   recipe_id
+   url
+   directions
+   nutritionalInfo
+   Cuisine
+   Ingredients
+   image. 
 The ingredients table will contain the following attributes:
-   > name
-   > recipe_count
-   > ingredients_id
-   > cuisines
-   > recipes
+   name
+   recipe_count
+   ingredients_id
+   cuisines
+   recipes
 The Cuisine table will contain the following attributes:
-   > name
-   > cusine_id
-   > url
-   > ingredients
-   > recipes
+   name
+   cusine_id
+   url
+   ingredients
+   recipes
    
    The following relationships will exist within the tables recipes have a one to many relationship with ingredients, ingredients have a many to many relationship to cuisine, and Cuisine have a one to many relationship with recipes. For the scope of project 3 the SQL database has not been implemented yet but the basic framework will look in a similar manner to the specified here. The data for the database will be obtained by parsing a json file obtained from the Pearson Kitchen Manager API.
 
