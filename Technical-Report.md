@@ -310,5 +310,7 @@ Tables (for Recipes, Ingredients, and Cuisines) are created using Django's manag
 
 #### Providing initial data for the database
   The basic mechanism used to populate the database is the `./manage.py loaddata <json_file>` command.  Django can make use of json files and of yaml files, but we opted for the former due to the fact that data was already provided in a json format from the Pearson Kitchen Manager API.
+  `loaddata` extracts data from the named jsons in the foodApp/fixtures directory (which is the default location for the initial datasets).  We may later alter `settings.py` so that we can load from multiple locations, but for now all the starting data remains in the `fixtures/` directory.
+ We loaded Ingredients and Cuisines first, since Recipes contains a ManyToManyField for its set of Ingredients, and a ForeignKey reference for the cuisine to which it belongs.
 
 ***
