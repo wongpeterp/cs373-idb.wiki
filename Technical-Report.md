@@ -260,11 +260,11 @@ Additionally, we connected the IP address of our server to the domain name, whic
 
 ## Database
 ###
-   The database now contains three main tables:
+The database now contains three main tables:
    > Recipes
    > Ingredients
    > Cuisines
-   The Recipes table will contain the following attributes:
+The Recipes table will contain the following attributes:
    > name
    > recipe_id
    > url
@@ -273,13 +273,13 @@ Additionally, we connected the IP address of our server to the domain name, whic
    > Cuisine
    > Ingredients
    > image. 
-   The ingredients table will contain the following attributes:
+The ingredients table will contain the following attributes:
    > name
    > recipe_count
    > ingredients_id
    > cuisines
    > recipes
-   The Cuisine table will contain the following attributes:
+The Cuisine table will contain the following attributes:
    > name
    > cusine_id
    > url
