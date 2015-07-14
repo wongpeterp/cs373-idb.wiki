@@ -24,12 +24,12 @@ This technical report discusses the various technologies and architectures used 
    We want a convenient, portable, intuitive recipe and pantry manager.  It should enable a user to search for and sort recipes based on 
    which ingredients they do and do not contain, the nutrition content of the recipes, and the cuisines to which those recipes correspond.
 
-   This app should be a useful tool for users wishing to find recipes that fit within a variety of contraints, such as recipes that
+   This app should be a useful tool for users wishing to find recipes that fit within a variety of constraints, such as recipes that
    include what a user already has in his or her pantry or refrigerator, low-budget recipes, and recipes that fit a particular 
    type of cuisine.
 
-### Use Cases
 ### Use cases 
+
 These use cases should serve as descriptions for the ways in which we envision users interacting with our website.
 Note: The primary focus of our website and the data behind it is the recipe-search functionality, since the API we chose to use is richly populated with information on recipes, but the information on models such as ingredients is somewhat more sparse or inaccessible without extra processing.  Therefore, although we may expand the functionality of this app given more processing or outside sources, our current use cases will be highly biased toward a recipe-focused perspective.
 
@@ -48,6 +48,9 @@ Note: The primary focus of our website and the data behind it is the recipe-sear
 ##Design
 
 ### RESTful API
+
+The API was documented using Apiary, and was implemented using the Django REST framework.
+
 
 ### DB models
   Within the database, we will have three models:
@@ -257,5 +260,34 @@ Additionally, we connected the IP address of our server to the domain name, whic
 
 ## Database
 ###
-   The database will be implemented using SQLAlchemy and MySQL. It will contain three main tables that include Recipes, Ingredients, and Cuisines. The Recipes table will contain the following attributes name, recipe_id, url, directions, nutritionalInfo, Cuisine, Ingredients and image. The ingredients table will contain the following attributes name, recipe_count, ingredients_id, cuisines, and recipes. The Cuisine table will contain the following attributes name, cusine_id, url, recipe_count, ingredients, and recipes. The following relationships will exist within the tables recipes have a one to many relationship with ingredients, ingredients have a many to many relationship to cuisine, and Cuisine have a one to many relationship with recipes. For the scope of project 3 the SQL database has not been implemented yet but the basic framework will look in a similar manner to the specified here. The data for the database will be obtained by parsing a json file obtained from the Pearson Kitchen Manager API.
+   The database now contains three main tables:
+   > Recipes
+   > Ingredients
+   > Cuisines
+   The Recipes table will contain the following attributes:
+   > name
+   > recipe_id
+   > url
+   > directions
+   > nutritionalInfo
+   > Cuisine
+   > Ingredients
+   > image. 
+   The ingredients table will contain the following attributes:
+   > name
+   > recipe_count
+   > ingredients_id
+   > cuisines
+   > recipes
+   The Cuisine table will contain the following attributes:
+   > name
+   > cusine_id
+   > url
+   > ingredients
+   > recipes
+   
+   The following relationships will exist within the tables recipes have a one to many relationship with ingredients, ingredients have a many to many relationship to cuisine, and Cuisine have a one to many relationship with recipes. For the scope of project 3 the SQL database has not been implemented yet but the basic framework will look in a similar manner to the specified here. The data for the database will be obtained by parsing a json file obtained from the Pearson Kitchen Manager API.
+
+#### Implementation:
+   The database was implemented with PostgreSQL
 ***
