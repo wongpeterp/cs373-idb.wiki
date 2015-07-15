@@ -313,4 +313,7 @@ Tables (for Recipes, Ingredients, and Cuisines) are created using Django's manag
   `loaddata` extracts data from the named jsons in the foodApp/fixtures directory (which is the default location for the initial datasets).  We may later alter `settings.py` so that we can load from multiple locations, but for now all the starting data remains in the `fixtures/` directory.
  We loaded Ingredients and Cuisines first, since Recipes contains a ManyToManyField for its set of Ingredients, and a ForeignKey reference for the cuisine to which it belongs.
 
+#### Setting up the database on the Rackspace server:
+
+
 ***
