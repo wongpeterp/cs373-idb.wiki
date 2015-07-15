@@ -228,6 +228,14 @@ Implementation Details – AngularJS/HTML
 #### Model Webpages
    This process is extremely similar for the creation of the model webpages, hence the second variable in the scope of all controllers for the relevant information used on the model page. Also included are full list pages, containing every element that has been pulled from the API for each model. This wealth of information is mostly dead links, but the pages built statically are fully functional.
 
+For the portion of the project involving dynamic web pages, the pages were built in HTML with css implemented, and the data was accessed through Django. I will briefly digress at this point to address the use of AngularJS in our project. All of the previously-written code for AngularJS was deleted for this phase, and replaced with Django expressions (which, fortunately, are very similar syntactically to AngularJS). A discussion with the TA and other groups revealed to us that AngularJS was not actually required to complete the project, or at least this phase. The structure for using it is still in the repository, should we choose to revisit it in the future.
+
+The data that is now displayed dynamically on the page is routed directly to the page as it loads through Django. This was the primary responsibility of some other members of the group, and I am not privy to the exact details, but the data takes on exactly the same for as it did when I accessed it using a JSON file in a static directory. Django allows for access to data sent into the page as it loads through the use of the double curly brace as an expression tag. The data always comes in under the name 'd', and all data could be dynamically accessed through shared names of fields. This means there is only one page for each type of page we display now.
+
+The code for sending in the data takes place in foodApp/views.py, which is outside of my area of work for this project. As long as it has been sent to a page (whose url is dynamically created in food/urls.py), that page can index the data. The page is then relatively straightforward, as far as displaying the correct data goes. There are a few loops that use the curly bracket-percent tag, these should also be fairly self explanatory. The most important thing in understanding the page is understanding the underlying data and what the fields are and how they are named. Behind the scenes, we used a simple .txt template to show what the inner dictionaries should look like.
+
+Most of the complexity in the current pages comes from the CSS, which I had a very minimal part in implementing. See Mario's documentation for more details.
+
 ### Bootstrap
 All pages are now using Bootstrap for UI/UX. For the Home and About page,two separate templates were used for the styling and presentation of information.
 
