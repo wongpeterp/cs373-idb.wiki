@@ -8,7 +8,7 @@
 ##[Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Implementation-Details)
 ####[Front-end: Technical Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Front-end:-Technical-Implementation-Details)
 ####[Back-end Technical Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Back-end-Technical-Implementation-Details)
-####[Rest API]
+####[Rest API] (https://github.com/wongpeterp/cs373-idb/wiki/Rest-API)
 
 ###Ops
 #####[Group Meeting Notes](https://github.com/wongpeterp/cs373-idb/wiki/Group-Meeting-Notes)
