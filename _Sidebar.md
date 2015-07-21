@@ -9,6 +9,7 @@
 ####[Front-end: Technical Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Front-end:-Technical-Implementation-Details)
 ####[Back-end Technical Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Back-end-Technical-Implementation-Details)
 ####[Rest API] (https://github.com/wongpeterp/cs373-idb/wiki/Rest-API)
+####[Rest API] (https://github.com/wongpeterp/cs373-idb/wiki/PlanIT Poker)
 
 ###Ops
 #####[Group Meeting Notes](https://github.com/wongpeterp/cs373-idb/wiki/Group-Meeting-Notes)
