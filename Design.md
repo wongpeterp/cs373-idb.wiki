@@ -55,3 +55,11 @@ For API details, please refer to the page documenting the restful API.
          recipe_count = models.IntegerField(default=0)
          ingredients = models.ForeignKey('Ingredients', default = "")
          recipes = models.ForeignKey("Recipes", default = "")`
+
+### Use Cases
+
+For use cases that our group designed with and for, please consult the following page:
+
+[Use Cases](https://github.com/wongpeterp/cs373-idb/wiki/Use-Cases)
+
+
