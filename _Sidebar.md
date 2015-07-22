@@ -5,7 +5,7 @@
 ##[Design](https://github.com/wongpeterp/cs373-idb/wiki/Design)
 ####[Use Cases](https://github.com/wongpeterp/cs373-idb/wiki/Use-Cases)
 
-##[Tools](https:////github.com/wongpeterp/cs373-idb/wiki/tools
+##[Tools](https:////github.com/wongpeterp/cs373-idb/wiki/tools)
 ##[Tests](https://github.com/wongpeterp/cs373-idb/wiki/Test-Cases)
 ##[Other](https://github.com/wongpeter/cs373-idb-wiki/Other)
 ##[Implementation Details](https://github.com/wongpeterp/cs373-idb/wiki/Implementation-Details)
