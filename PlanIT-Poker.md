@@ -24,38 +24,49 @@ The various 10 stories for our group were:
 
 1) As a developer,  I want to implement a search feature so that clickable AND and OR results are displayed.
 Estimated Points: 5
+Actual: 12
 
 2) As a developer, I desire the unit application's unit tests to run on the about page.
 Estimated Points: 3
+Actual: 3
 
 3) In order to exercise the API of group 2, I want to develop a table displaying the use of their models.
 Estimated Points: 3
+Actual: 3
 
 4) As a developer, I want to critique our site.
 Estimated Points: 4
+Actual: 2
 
 5) As a developer, I want to critique the site of group 2. 
 Estimated Points : 1/2
+Actual: 1
 
 6) As a team, we want to create a presentation through prezi.
 Estimated Points: 2
+Actual: 2
 
 7) As a group of developers, we want to finish our technical report with 5,000 words.
 Estimated Points: 3
+Actual : 4
 
 8) As a developer, I want to confirm our unit tests on the CI job.
 Estimated Points: 2
+Actual : 2
 
 9) As a developer, I want to implement a page of angular js
 Estimated : ? 
+Actual: N/A
 
 10) As a group of developers, we want to plan through planning poker.
 Estimated: 1/2
+Actual: 1/2
 
 ### Implementation and Use
 
-Through the point setting system provided by planIT poker, we were able to gauge our progress based on our estimates. However as it was our first iteration, gauging the definition of points was difficult. Some items took considerably more amount of time, such as the implementation of a search feature. Other stories took little to no time such as the critiquing of our assigned peer site. Yet the planning poker allowed a more collaborative way of implementing features which guided a more organized project. 
+Through the point setting system provided by planIT poker, we were able to gauge our progress based on our estimates. However as it was our first iteration, gauging the definition of points was difficult. Some items took considerably more amount of time, such as the implementation of a search feature. Other stories took little to no time such as the critiquing of our assigned peer site. Yet the planning poker allowed a more collaborative way of implementing features which guided a more organized project.
 
 ### Reflection
 
 Overall, the implementation of the features varied upon our estimates. Yet with more iterations our team would of been more proficient on handling PlanIT Poker. 
+
