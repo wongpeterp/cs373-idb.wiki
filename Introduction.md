@@ -8,6 +8,14 @@ This technical report discusses the various technologies and architectures used 
 ### The Problem
 
    We want a convenient, portable, intuitive recipe and pantry manager.  It should enable a user to search for and sort recipes based on 
+
+
+### Use Cases
+
+For use cases that our group designed with and for, please consult the following page:
+
+[Use Cases](https://github.com/wongpeterp/cs373-idb/wiki/Use-Cases)
+
    which ingredients they do and do not contain, the nutrition content of the recipes, and the cuisines to which those recipes correspond.
 
    This app should be a useful tool for users wishing to find recipes that fit within a variety of contraints, such as recipes that
