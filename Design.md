@@ -62,10 +62,5 @@ eventually seemed to be too powerful and extensive an application for our purpos
  One challenging portion of this implementation was the use of Query set objects, located in the Q module from django.db.models.  This was largely challenging (given the time constraints, not for lack of [documentation](https://docs.djangoproject.com/en/1.8/topics/db/queries/). Since we were accustomed to working almost entirely with json objects and python iterables, working with non-iterable objects was somewhat difficult to handle, and involved a considerable number of casts and conversions of the correct query set objects. 
 
 
-### Use Cases
-
-For use cases that our group designed with and for, please consult the following page:
-
-[Use Cases](https://github.com/wongpeterp/cs373-idb/wiki/Use-Cases)
 
 
