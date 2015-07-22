@@ -2,6 +2,10 @@
 
 ### RESTful API
 
+For API details, please refer to the page documenting the restful API.
+
+[Rest_API](https://github.com/wongpeterp/cs373-idb/wiki/Rest-API)
+
 ### DB models
   Within the database, we will have three models:
 * Recipes
