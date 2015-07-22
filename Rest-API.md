@@ -5,3 +5,9 @@ While the API was documented in the apiary API file,  the implementation was per
 The available calls to our Restful API are to obtain lists of recipes, ingredients, and cuisines, yet individual cuisines, recipes, and ingredients can be obtained as noted by the apiary documentation. 
 
 Our design decision for using the Django framework API was chosen because of its simple and clean implementation. 
+
+For the apiary documentation. Please refer to the following page:
+
+[Apiary Link](http://docs.8bytedining.apiary.io/#)
+
+
