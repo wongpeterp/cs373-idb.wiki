@@ -2,6 +2,16 @@
 
 unit tests of the models
 
+###Goal of Test implementation
+
+The goal of our 19 unit tests is to test three different models of the project and the API. By testing the API for a list of models as well as an individual element of a model, a user is able to access the data that is held in the site database, and which upon our site functions on. 
+
+For each test, both database and API tests were mocked with the test data encapsulated in the test. Upon processing in the project, the expected data is verified. 
+
+Below is a snippet of our unit tests suite in tests.py
+
+###unit tests of the models
+
 `def test_recipes_model1(self):
        Recipes.objects.create(name= 'Irish Soda Bread', recipe_id = 'Irish Soda Bread', url ="https://api.pearson.com/kitchen-manager/v1/recipes/irish-soda-bread", directions = 'Soak the currants in the whiskey until plump, at least 1 hour. Sift the dry ingredients together. Stir in the currants and whiskey. Stir in the buttermilk, making a stiff batter. Spread the batter in a greased 8-inch (20-centimeter) round cake pan. Bake at 350°F (180°C) until well browned and firm, approximately 30 minutes.', nutritionalInfo =""  , cuisineGivenRecipe = "British Isles", ingredients ="salt")
        recipe_get = Recipes.objects.get(name= "Irish Soda Bread")
